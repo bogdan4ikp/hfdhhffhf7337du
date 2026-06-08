@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Paws",
+  "description": "Официальная посадочная страница премиального корма для кошек Velvet Paws. Включает эффектное видео, раздел о компании, каталог продукции и контакты.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
